@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Угадай число - Игровой бот</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        .game-info {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .rules {
+            background-color: #e8f4f8;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin-bottom: 20px;
+            border-radius: 4px;
+        }
+
+        .attempts {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+        }
+    </style>
+    <script defer src="./script.js"></script>
+</head>
+
+<body>
+    <h1>🎮 Игровой бот "Угадай число"</h1>
+
+    <div class="game-info">
+        <p>Откройте консоль разработчика (F12) для просмотра процесса игры.</p>
+        <p>Игра начнется автоматически после загрузки страницы.</p>
+    </div>
+
+    <div class="rules">
+        <h3>Правила игры:</h3>
+        <ul>
+            <li>Бот загадывает число от 1 до 100</li>
+            <li>У вас есть 10 попыток, чтобы угадать его</li>
+            <li>После каждой попытки бот подскажет, больше или меньше загаданное число</li>
+            <li>Если введёте не число - получите предупреждение</li>
+            <li>Нажмите "Отмена", чтобы выйти из игры</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>Удачи в игре! 🎯</p>
+    </div>
+</body>
+
+</html>
